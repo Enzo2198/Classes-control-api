@@ -1,0 +1,1 @@
+{"version":3,"file":"module.js","sourceRoot":"","sources":["../../src/mail/module.ts"],"names":[],"mappings":";;;;;;;;;AAAA,2CAAsC;AACtC,oCAAyC;AACzC,yCAA4C;AAWrC,IAAM,UAAU,GAAhB,MAAM,UAAU;CAAG,CAAA;AAAb,gCAAU;qBAAV,UAAU;IATtB,IAAA,eAAM,EAAC;QACN,SAAS,EAAE;YACT;gBACE,OAAO,EAAE,wBAAgB;gBACzB,QAAQ,EAAE,sBAAW;aACtB;SACF;QACD,OAAO,EAAE,CAAC,wBAAgB,CAAC;KAC5B,CAAC;GACW,UAAU,CAAG"}
